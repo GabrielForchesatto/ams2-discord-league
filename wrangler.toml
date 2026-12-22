@@ -1,0 +1,14 @@
+﻿name = "minha-liga-ams2"
+compatibility_date = "2025-11-01"
+pages_build_output_dir = "public"
+
+# Valores públicos do seu app no Discord, em Informações gerais (não são segredos).
+[vars]
+DISCORD_APP_ID = "COLOQUE_O_ID_DO_APP"
+DISCORD_PUBLIC_KEY = "COLOQUE_A_CHAVE_PUBLICA_DO_APP"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "minha-liga-ams2"
+database_id = "COLOQUE_O_ID_DO_BANCO_D1"
+migrations_dir = "migrations"

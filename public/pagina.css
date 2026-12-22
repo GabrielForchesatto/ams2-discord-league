@@ -1,0 +1,69 @@
+:root {
+  color-scheme: dark;
+  --fundo: #0b1220;
+  --superficie: #121b2f;
+  --alta: #1b2740;
+  --borda: #2a3a58;
+  --borda-campo: #6b7fa6;
+  --texto: #e8edf6;
+  --apoio: #a9b8d1;
+  --destaque: #22d3ee;
+  --sobre-destaque: #04161c;
+  --erro: #ff9d9d;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+main { max-width: 560px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0; }
+h2, legend { font-size: 1.1rem; font-weight: 600; margin: 0 0 4px; padding: 0; }
+p { margin: 0; }
+.apoio { color: var(--apoio); }
+.pequeno { font-size: 0.875rem; }
+fieldset { border: 0; padding: 0; margin: 32px 0 0; min-width: 0; }
+.dois { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 16px; }
+.campo { margin-top: 14px; position: relative; min-width: 0; }
+label, .rotulo { display: block; font-weight: 500; margin-bottom: 6px; }
+input, select, textarea, button { font: inherit; color: inherit; }
+input, select, textarea, .abrir {
+  width: 100%; min-height: 46px; padding: 10px 12px; border-radius: 8px;
+  background: var(--superficie); border: 1px solid var(--borda-campo);
+}
+textarea { resize: vertical; display: block; }
+.abrir { display: flex; justify-content: space-between; align-items: center; text-align: left; cursor: pointer; }
+.abrir svg { width: 18px; height: 18px; flex: none; }
+:focus-visible { outline: 2px solid var(--destaque); outline-offset: 2px; }
+[aria-invalid="true"] { border-color: var(--erro); }
+.erro { color: var(--erro); font-size: 0.875rem; margin-top: 6px; }
+.erro:empty { display: none; }
+button { cursor: pointer; }
+.principal { margin-top: 32px; min-height: 48px; padding: 0 22px; border: 0; border-radius: 8px; background: var(--destaque); color: var(--sobre-destaque); font-weight: 600; }
+.principal:hover { background: #67e3f5; }
+.principal[aria-busy="true"] { cursor: progress; opacity: 0.75; }
+.caixa { background: var(--superficie); border: 1px solid var(--borda); border-radius: 10px; padding: 16px 18px; margin-top: 24px; white-space: pre-line; }
+.marcar { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; margin: 0; min-height: 44px; padding-top: 10px; }
+.marcar input { width: 20px; min-height: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--destaque); flex: none; }
+details { margin-top: 28px; border-top: 1px solid var(--borda); }
+summary { cursor: pointer; font-weight: 600; min-height: 44px; padding: 12px 0; }
+
+.janela {
+  position: absolute; z-index: 2; left: 0; right: 0; top: calc(100% + 6px); padding: 10px;
+  background: var(--alta); border: 1px solid var(--borda-campo); border-radius: 10px; box-shadow: 0 12px 32px rgb(0 0 0 / 0.5);
+  transform-origin: top; animation: abrir 0.14s ease-out;
+}
+@keyframes abrir { from { transform: scaleY(0.92); opacity: 0; } }
+.mes { display: flex; justify-content: space-between; align-items: center; font-weight: 600; margin-bottom: 6px; }
+.grade { display: grid; gap: 2px; text-align: center; }
+.dias { grid-template-columns: repeat(7, 1fr); }
+.horas { grid-template-columns: repeat(6, 1fr); }
+.grade button, .mes button { min-height: 40px; min-width: 40px; padding: 0; border: 0; border-radius: 8px; background: none; }
+.grade button:hover:not(:disabled), .mes button:hover { background: var(--borda); }
+.grade button:disabled { color: #66779a; cursor: default; }
+.grade .escolhido { background: var(--destaque) !important; color: var(--sobre-destaque); font-weight: 600; }
+.semana { color: var(--apoio); font-size: 0.8rem; padding: 4px 0; }
+.lista { max-height: 296px; overflow-y: auto; padding: 6px; }
+.opcao { display: flex; justify-content: space-between; gap: 12px; padding: 10px; border-radius: 8px; cursor: pointer; }
+.opcao:hover, .opcao[aria-selected="true"] { background: var(--borda); }
+.opcao span + span { color: var(--apoio); font-size: 0.875rem; text-align: right; }
+@media (prefers-reduced-motion: reduce) { .janela { animation: none; } }
+@media (min-width: 560px) { .dois .janela { min-width: 320px; } .dois .campo:nth-child(2) .janela { left: auto; } }

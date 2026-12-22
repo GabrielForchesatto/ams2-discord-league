@@ -1,0 +1,1479 @@
+// Amostra inventada no formato do addon sms_stats. Nenhum piloto, SteamID ou resultado é real.
+{
+ "stats": {
+  "history": [
+   {
+    "start_time": 1787094300,
+    "end_time": 1787097300,
+    "finished": true,
+    "setup": {
+     "TrackId": -916478809
+    },
+    "members": {
+     "1000": {
+      "name": "XYZ Falcao ®",
+      "steamid": "76561190000000001"
+     },
+     "1001": {
+      "name": "Valdir",
+      "steamid": "76561190000000002"
+     },
+     "1002": {
+      "name": "Tampinha",
+      "steamid": "76561190000000003"
+     },
+     "1003": {
+      "name": "loboazul",
+      "steamid": "76561190000000004"
+     },
+     "1004": {
+      "name": "Carla Nogueira",
+      "steamid": "76561190000000005"
+     },
+     "1005": {
+      "name": "Beto Faísca",
+      "steamid": "76561190000000006"
+     },
+     "1006": {
+      "name": "M. Andrade",
+      "steamid": "76561190000000007"
+     },
+     "1007": {
+      "name": "Trovão 77",
+      "steamid": "76561190000000008"
+     },
+     "1008": {
+      "name": "Nina Prado",
+      "steamid": "76561190000000009"
+     },
+     "1009": {
+      "name": "J. Bastos",
+      "steamid": "76561190000000010"
+     },
+     "1010": {
+      "name": "Kart Velho",
+      "steamid": "76561190000000011"
+     },
+     "1011": {
+      "name": "T. Okada",
+      "steamid": "76561190000000012"
+     },
+     "1012": {
+      "name": "Dona Marta",
+      "steamid": "76561190000000013"
+     },
+     "1013": {
+      "name": "Zé Freio",
+      "steamid": "76561190000000014"
+     }
+    },
+    "participants": {
+     "0": {
+      "Name": "XYZ Falcao ®",
+      "SteamID": "76561190000000001"
+     },
+     "1": {
+      "Name": "Valdir",
+      "SteamID": "76561190000000002"
+     },
+     "2": {
+      "Name": "Tampinha",
+      "SteamID": "76561190000000003"
+     },
+     "3": {
+      "Name": "loboazul",
+      "SteamID": "76561190000000004"
+     },
+     "4": {
+      "Name": "Carla Nogueira",
+      "SteamID": "76561190000000005"
+     },
+     "5": {
+      "Name": "Beto Faísca",
+      "SteamID": "76561190000000006"
+     },
+     "6": {
+      "Name": "M. Andrade",
+      "SteamID": "76561190000000007"
+     },
+     "7": {
+      "Name": "Trovão 77",
+      "SteamID": "76561190000000008"
+     },
+     "8": {
+      "Name": "Nina Prado",
+      "SteamID": "76561190000000009"
+     },
+     "9": {
+      "Name": "J. Bastos",
+      "SteamID": "76561190000000010"
+     },
+     "10": {
+      "Name": "Kart Velho",
+      "SteamID": "76561190000000011"
+     },
+     "11": {
+      "Name": "T. Okada",
+      "SteamID": "76561190000000012"
+     },
+     "12": {
+      "Name": "Dona Marta",
+      "SteamID": "76561190000000013"
+     },
+     "13": {
+      "Name": "Zé Freio",
+      "SteamID": "76561190000000014"
+     }
+    },
+    "stages": {
+     "qualifying1": {
+      "start_time": 1787094360,
+      "results": [
+       {
+        "refid": 1003,
+        "participantid": 3,
+        "is_player": true,
+        "name": "loboazul",
+        "attributes": {
+         "RacePosition": 1,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 63466
+        }
+       },
+       {
+        "refid": 1000,
+        "participantid": 0,
+        "is_player": true,
+        "name": "XYZ Falcao ®",
+        "attributes": {
+         "RacePosition": 2,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 63547
+        }
+       },
+       {
+        "refid": 1004,
+        "participantid": 4,
+        "is_player": true,
+        "name": "Carla Nogueira",
+        "attributes": {
+         "RacePosition": 3,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 63658
+        }
+       },
+       {
+        "refid": 1009,
+        "participantid": 9,
+        "is_player": true,
+        "name": "J. Bastos",
+        "attributes": {
+         "RacePosition": 4,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 63962
+        }
+       },
+       {
+        "refid": 1005,
+        "participantid": 5,
+        "is_player": true,
+        "name": "Beto Faísca",
+        "attributes": {
+         "RacePosition": 5,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64035
+        }
+       },
+       {
+        "refid": 1011,
+        "participantid": 11,
+        "is_player": true,
+        "name": "T. Okada",
+        "attributes": {
+         "RacePosition": 6,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64104
+        }
+       },
+       {
+        "refid": 1012,
+        "participantid": 12,
+        "is_player": true,
+        "name": "Dona Marta",
+        "attributes": {
+         "RacePosition": 7,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64232
+        }
+       },
+       {
+        "refid": 1001,
+        "participantid": 1,
+        "is_player": true,
+        "name": "Valdir",
+        "attributes": {
+         "RacePosition": 8,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64302
+        }
+       },
+       {
+        "refid": 1013,
+        "participantid": 13,
+        "is_player": true,
+        "name": "Zé Freio",
+        "attributes": {
+         "RacePosition": 9,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64524
+        }
+       },
+       {
+        "refid": 1002,
+        "participantid": 2,
+        "is_player": true,
+        "name": "Tampinha",
+        "attributes": {
+         "RacePosition": 10,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64620
+        }
+       },
+       {
+        "refid": 1008,
+        "participantid": 8,
+        "is_player": true,
+        "name": "Nina Prado",
+        "attributes": {
+         "RacePosition": 11,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64686
+        }
+       },
+       {
+        "refid": 1010,
+        "participantid": 10,
+        "is_player": true,
+        "name": "Kart Velho",
+        "attributes": {
+         "RacePosition": 12,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 64836
+        }
+       },
+       {
+        "refid": 1006,
+        "participantid": 6,
+        "is_player": true,
+        "name": "M. Andrade",
+        "attributes": {
+         "RacePosition": 13,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 65075
+        }
+       },
+       {
+        "refid": 1007,
+        "participantid": 7,
+        "is_player": true,
+        "name": "Trovão 77",
+        "attributes": {
+         "RacePosition": 14,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 65130
+        }
+       }
+      ]
+     },
+     "race1": {
+      "start_time": 1787095260,
+      "results": [
+       {
+        "refid": 1000,
+        "participantid": 0,
+        "is_player": true,
+        "name": "XYZ Falcao ®",
+        "attributes": {
+         "RacePosition": 1,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1540672,
+         "FastestLapTime": 63575
+        }
+       },
+       {
+        "refid": 1004,
+        "participantid": 4,
+        "is_player": true,
+        "name": "Carla Nogueira",
+        "attributes": {
+         "RacePosition": 2,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1542931,
+         "FastestLapTime": 63756
+        }
+       },
+       {
+        "refid": 1001,
+        "participantid": 1,
+        "is_player": true,
+        "name": "Valdir",
+        "attributes": {
+         "RacePosition": 3,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1544922,
+         "FastestLapTime": 63661
+        }
+       },
+       {
+        "refid": 1003,
+        "participantid": 3,
+        "is_player": true,
+        "name": "loboazul",
+        "attributes": {
+         "RacePosition": 4,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1547016,
+         "FastestLapTime": 63805
+        }
+       },
+       {
+        "refid": 1006,
+        "participantid": 6,
+        "is_player": true,
+        "name": "M. Andrade",
+        "attributes": {
+         "RacePosition": 5,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1549165,
+         "FastestLapTime": 63919
+        }
+       },
+       {
+        "refid": 1002,
+        "participantid": 2,
+        "is_player": true,
+        "name": "Tampinha",
+        "attributes": {
+         "RacePosition": 6,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1551707,
+         "FastestLapTime": 64064
+        }
+       },
+       {
+        "refid": 1008,
+        "participantid": 8,
+        "is_player": true,
+        "name": "Nina Prado",
+        "attributes": {
+         "RacePosition": 7,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1554467,
+         "FastestLapTime": 64258
+        }
+       },
+       {
+        "refid": 1005,
+        "participantid": 5,
+        "is_player": true,
+        "name": "Beto Faísca",
+        "attributes": {
+         "RacePosition": 8,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1556414,
+         "FastestLapTime": 64446
+        }
+       },
+       {
+        "refid": 1009,
+        "participantid": 9,
+        "is_player": true,
+        "name": "J. Bastos",
+        "attributes": {
+         "RacePosition": 9,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1558559,
+         "FastestLapTime": 64417
+        }
+       },
+       {
+        "refid": 1007,
+        "participantid": 7,
+        "is_player": true,
+        "name": "Trovão 77",
+        "attributes": {
+         "RacePosition": 10,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1560589,
+         "FastestLapTime": 64669
+        }
+       },
+       {
+        "refid": 1011,
+        "participantid": 11,
+        "is_player": true,
+        "name": "T. Okada",
+        "attributes": {
+         "RacePosition": 11,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1562987,
+         "FastestLapTime": 64838
+        }
+       },
+       {
+        "refid": 1010,
+        "participantid": 10,
+        "is_player": true,
+        "name": "Kart Velho",
+        "attributes": {
+         "RacePosition": 12,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1565195,
+         "FastestLapTime": 65024
+        }
+       },
+       {
+        "refid": 1013,
+        "participantid": 13,
+        "is_player": true,
+        "name": "Zé Freio",
+        "attributes": {
+         "RacePosition": 13,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 24,
+         "TotalTime": 1567745,
+         "FastestLapTime": 65001
+        }
+       },
+       {
+        "refid": 1012,
+        "participantid": 12,
+        "is_player": true,
+        "name": "Dona Marta",
+        "attributes": {
+         "RacePosition": 14,
+         "State": "Retired",
+         "VehicleId": 1785300635,
+         "Lap": 4,
+         "TotalTime": 0,
+         "FastestLapTime": 65205
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "start_time": 1787098200,
+    "end_time": 1787101200,
+    "finished": true,
+    "setup": {
+     "TrackId": 775712153
+    },
+    "members": {
+     "1000": {
+      "name": "XYZ Falcao ®",
+      "steamid": "76561190000000001"
+     },
+     "1001": {
+      "name": "Valdir",
+      "steamid": "76561190000000002"
+     },
+     "1002": {
+      "name": "Tampinha",
+      "steamid": "76561190000000003"
+     },
+     "1003": {
+      "name": "loboazul",
+      "steamid": "76561190000000004"
+     },
+     "1004": {
+      "name": "Carla Nogueira",
+      "steamid": "76561190000000005"
+     },
+     "1005": {
+      "name": "Beto Faísca",
+      "steamid": "76561190000000006"
+     },
+     "1006": {
+      "name": "M. Andrade",
+      "steamid": "76561190000000007"
+     },
+     "1007": {
+      "name": "Trovão 77",
+      "steamid": "76561190000000008"
+     },
+     "1008": {
+      "name": "Nina Prado",
+      "steamid": "76561190000000009"
+     },
+     "1009": {
+      "name": "J. Bastos",
+      "steamid": "76561190000000010"
+     },
+     "1010": {
+      "name": "Kart Velho",
+      "steamid": "76561190000000011"
+     },
+     "1011": {
+      "name": "T. Okada",
+      "steamid": "76561190000000012"
+     },
+     "1012": {
+      "name": "Dona Marta",
+      "steamid": "76561190000000013"
+     },
+     "1013": {
+      "name": "Zé Freio",
+      "steamid": "76561190000000014"
+     }
+    },
+    "participants": {
+     "0": {
+      "Name": "XYZ Falcao ®",
+      "SteamID": "76561190000000001"
+     },
+     "1": {
+      "Name": "Valdir",
+      "SteamID": "76561190000000002"
+     },
+     "2": {
+      "Name": "Tampinha",
+      "SteamID": "76561190000000003"
+     },
+     "3": {
+      "Name": "loboazul",
+      "SteamID": "76561190000000004"
+     },
+     "4": {
+      "Name": "Carla Nogueira",
+      "SteamID": "76561190000000005"
+     },
+     "5": {
+      "Name": "Beto Faísca",
+      "SteamID": "76561190000000006"
+     },
+     "6": {
+      "Name": "M. Andrade",
+      "SteamID": "76561190000000007"
+     },
+     "7": {
+      "Name": "Trovão 77",
+      "SteamID": "76561190000000008"
+     },
+     "8": {
+      "Name": "Nina Prado",
+      "SteamID": "76561190000000009"
+     },
+     "9": {
+      "Name": "J. Bastos",
+      "SteamID": "76561190000000010"
+     },
+     "10": {
+      "Name": "Kart Velho",
+      "SteamID": "76561190000000011"
+     },
+     "11": {
+      "Name": "T. Okada",
+      "SteamID": "76561190000000012"
+     },
+     "12": {
+      "Name": "Dona Marta",
+      "SteamID": "76561190000000013"
+     },
+     "13": {
+      "Name": "Zé Freio",
+      "SteamID": "76561190000000014"
+     }
+    },
+    "stages": {
+     "qualifying1": {
+      "start_time": 1787098260,
+      "results": [
+       {
+        "refid": 1003,
+        "participantid": 3,
+        "is_player": true,
+        "name": "loboazul",
+        "attributes": {
+         "RacePosition": 1,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 141511
+        }
+       },
+       {
+        "refid": 1001,
+        "participantid": 1,
+        "is_player": true,
+        "name": "Valdir",
+        "attributes": {
+         "RacePosition": 2,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 141635
+        }
+       },
+       {
+        "refid": 1004,
+        "participantid": 4,
+        "is_player": true,
+        "name": "Carla Nogueira",
+        "attributes": {
+         "RacePosition": 3,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 142234
+        }
+       },
+       {
+        "refid": 1010,
+        "participantid": 10,
+        "is_player": true,
+        "name": "Kart Velho",
+        "attributes": {
+         "RacePosition": 4,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 142056
+        }
+       },
+       {
+        "refid": 1005,
+        "participantid": 5,
+        "is_player": true,
+        "name": "Beto Faísca",
+        "attributes": {
+         "RacePosition": 5,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 142819
+        }
+       },
+       {
+        "refid": 1008,
+        "participantid": 8,
+        "is_player": true,
+        "name": "Nina Prado",
+        "attributes": {
+         "RacePosition": 6,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 142703
+        }
+       },
+       {
+        "refid": 1011,
+        "participantid": 11,
+        "is_player": true,
+        "name": "T. Okada",
+        "attributes": {
+         "RacePosition": 7,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 143159
+        }
+       },
+       {
+        "refid": 1012,
+        "participantid": 12,
+        "is_player": true,
+        "name": "Dona Marta",
+        "attributes": {
+         "RacePosition": 8,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 143259
+        }
+       },
+       {
+        "refid": 1007,
+        "participantid": 7,
+        "is_player": true,
+        "name": "Trovão 77",
+        "attributes": {
+         "RacePosition": 9,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 143732
+        }
+       },
+       {
+        "refid": 1013,
+        "participantid": 13,
+        "is_player": true,
+        "name": "Zé Freio",
+        "attributes": {
+         "RacePosition": 10,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 143879
+        }
+       },
+       {
+        "refid": 1000,
+        "participantid": 0,
+        "is_player": true,
+        "name": "XYZ Falcao ®",
+        "attributes": {
+         "RacePosition": 11,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 144100
+        }
+       },
+       {
+        "refid": 1009,
+        "participantid": 9,
+        "is_player": true,
+        "name": "J. Bastos",
+        "attributes": {
+         "RacePosition": 12,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 144591
+        }
+       },
+       {
+        "refid": 1002,
+        "participantid": 2,
+        "is_player": true,
+        "name": "Tampinha",
+        "attributes": {
+         "RacePosition": 13,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 144840
+        }
+       },
+       {
+        "refid": 1006,
+        "participantid": 6,
+        "is_player": true,
+        "name": "M. Andrade",
+        "attributes": {
+         "RacePosition": 14,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 145099
+        }
+       }
+      ]
+     },
+     "race1": {
+      "start_time": 1787099160,
+      "results": [
+       {
+        "refid": 1003,
+        "participantid": 3,
+        "is_player": true,
+        "name": "loboazul",
+        "attributes": {
+         "RacePosition": 1,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1572246,
+         "FastestLapTime": 141574
+        }
+       },
+       {
+        "refid": 1001,
+        "participantid": 1,
+        "is_player": true,
+        "name": "Valdir",
+        "attributes": {
+         "RacePosition": 2,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1574555,
+         "FastestLapTime": 141609
+        }
+       },
+       {
+        "refid": 1004,
+        "participantid": 4,
+        "is_player": true,
+        "name": "Carla Nogueira",
+        "attributes": {
+         "RacePosition": 3,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1576820,
+         "FastestLapTime": 142293
+        }
+       },
+       {
+        "refid": 1002,
+        "participantid": 2,
+        "is_player": true,
+        "name": "Tampinha",
+        "attributes": {
+         "RacePosition": 4,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1578902,
+         "FastestLapTime": 142556
+        }
+       },
+       {
+        "refid": 1000,
+        "participantid": 0,
+        "is_player": true,
+        "name": "XYZ Falcao ®",
+        "attributes": {
+         "RacePosition": 5,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1581512,
+         "FastestLapTime": 142644
+        }
+       },
+       {
+        "refid": 1009,
+        "participantid": 9,
+        "is_player": true,
+        "name": "J. Bastos",
+        "attributes": {
+         "RacePosition": 6,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1583963,
+         "FastestLapTime": 142807
+        }
+       },
+       {
+        "refid": 1006,
+        "participantid": 6,
+        "is_player": true,
+        "name": "M. Andrade",
+        "attributes": {
+         "RacePosition": 7,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1586372,
+         "FastestLapTime": 143189
+        }
+       },
+       {
+        "refid": 1005,
+        "participantid": 5,
+        "is_player": true,
+        "name": "Beto Faísca",
+        "attributes": {
+         "RacePosition": 8,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1588580,
+         "FastestLapTime": 143214
+        }
+       },
+       {
+        "refid": 1012,
+        "participantid": 12,
+        "is_player": true,
+        "name": "Dona Marta",
+        "attributes": {
+         "RacePosition": 9,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1590418,
+         "FastestLapTime": 143677
+        }
+       },
+       {
+        "refid": 1008,
+        "participantid": 8,
+        "is_player": true,
+        "name": "Nina Prado",
+        "attributes": {
+         "RacePosition": 10,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1593324,
+         "FastestLapTime": 143918
+        }
+       },
+       {
+        "refid": 1007,
+        "participantid": 7,
+        "is_player": true,
+        "name": "Trovão 77",
+        "attributes": {
+         "RacePosition": 11,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1595417,
+         "FastestLapTime": 144405
+        }
+       },
+       {
+        "refid": 1013,
+        "participantid": 13,
+        "is_player": true,
+        "name": "Zé Freio",
+        "attributes": {
+         "RacePosition": 12,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1597870,
+         "FastestLapTime": 144334
+        }
+       },
+       {
+        "refid": 1010,
+        "participantid": 10,
+        "is_player": true,
+        "name": "Kart Velho",
+        "attributes": {
+         "RacePosition": 13,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 11,
+         "TotalTime": 1599663,
+         "FastestLapTime": 145146
+        }
+       },
+       {
+        "refid": 1011,
+        "participantid": 11,
+        "is_player": true,
+        "name": "T. Okada",
+        "attributes": {
+         "RacePosition": 14,
+         "State": "Retired",
+         "VehicleId": 1785300635,
+         "Lap": 4,
+         "TotalTime": 0,
+         "FastestLapTime": 144938
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "start_time": 1786489500,
+    "end_time": 1786492500,
+    "finished": true,
+    "setup": {
+     "TrackId": 2074495683
+    },
+    "members": {
+     "1000": {
+      "name": "XYZ Falcao ®",
+      "steamid": "76561190000000001"
+     },
+     "1001": {
+      "name": "Valdir",
+      "steamid": "76561190000000002"
+     },
+     "1002": {
+      "name": "Tampinha",
+      "steamid": "76561190000000003"
+     },
+     "1003": {
+      "name": "loboazul",
+      "steamid": "76561190000000004"
+     },
+     "1004": {
+      "name": "Carla Nogueira",
+      "steamid": "76561190000000005"
+     },
+     "1005": {
+      "name": "Beto Faísca",
+      "steamid": "76561190000000006"
+     },
+     "1006": {
+      "name": "M. Andrade",
+      "steamid": "76561190000000007"
+     },
+     "1007": {
+      "name": "Trovão 77",
+      "steamid": "76561190000000008"
+     },
+     "1008": {
+      "name": "Nina Prado",
+      "steamid": "76561190000000009"
+     },
+     "1009": {
+      "name": "J. Bastos",
+      "steamid": "76561190000000010"
+     },
+     "1010": {
+      "name": "Kart Velho",
+      "steamid": "76561190000000011"
+     },
+     "1011": {
+      "name": "T. Okada",
+      "steamid": "76561190000000012"
+     },
+     "1012": {
+      "name": "Dona Marta",
+      "steamid": "76561190000000013"
+     },
+     "1013": {
+      "name": "Zé Freio",
+      "steamid": "76561190000000014"
+     }
+    },
+    "participants": {
+     "0": {
+      "Name": "XYZ Falcao ®",
+      "SteamID": "76561190000000001"
+     },
+     "1": {
+      "Name": "Valdir",
+      "SteamID": "76561190000000002"
+     },
+     "2": {
+      "Name": "Tampinha",
+      "SteamID": "76561190000000003"
+     },
+     "3": {
+      "Name": "loboazul",
+      "SteamID": "76561190000000004"
+     },
+     "4": {
+      "Name": "Carla Nogueira",
+      "SteamID": "76561190000000005"
+     },
+     "5": {
+      "Name": "Beto Faísca",
+      "SteamID": "76561190000000006"
+     },
+     "6": {
+      "Name": "M. Andrade",
+      "SteamID": "76561190000000007"
+     },
+     "7": {
+      "Name": "Trovão 77",
+      "SteamID": "76561190000000008"
+     },
+     "8": {
+      "Name": "Nina Prado",
+      "SteamID": "76561190000000009"
+     },
+     "9": {
+      "Name": "J. Bastos",
+      "SteamID": "76561190000000010"
+     },
+     "10": {
+      "Name": "Kart Velho",
+      "SteamID": "76561190000000011"
+     },
+     "11": {
+      "Name": "T. Okada",
+      "SteamID": "76561190000000012"
+     },
+     "12": {
+      "Name": "Dona Marta",
+      "SteamID": "76561190000000013"
+     },
+     "13": {
+      "Name": "Zé Freio",
+      "SteamID": "76561190000000014"
+     }
+    },
+    "stages": {
+     "qualifying1": {
+      "start_time": 1786489560,
+      "results": [
+       {
+        "refid": 1009,
+        "participantid": 9,
+        "is_player": true,
+        "name": "J. Bastos",
+        "attributes": {
+         "RacePosition": 1,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 66151
+        }
+       },
+       {
+        "refid": 1011,
+        "participantid": 11,
+        "is_player": true,
+        "name": "T. Okada",
+        "attributes": {
+         "RacePosition": 2,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 66407
+        }
+       },
+       {
+        "refid": 1004,
+        "participantid": 4,
+        "is_player": true,
+        "name": "Carla Nogueira",
+        "attributes": {
+         "RacePosition": 3,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 66565
+        }
+       },
+       {
+        "refid": 1007,
+        "participantid": 7,
+        "is_player": true,
+        "name": "Trovão 77",
+        "attributes": {
+         "RacePosition": 4,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 66515
+        }
+       },
+       {
+        "refid": 1013,
+        "participantid": 13,
+        "is_player": true,
+        "name": "Zé Freio",
+        "attributes": {
+         "RacePosition": 5,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 66699
+        }
+       },
+       {
+        "refid": 1005,
+        "participantid": 5,
+        "is_player": true,
+        "name": "Beto Faísca",
+        "attributes": {
+         "RacePosition": 6,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 66822
+        }
+       },
+       {
+        "refid": 1010,
+        "participantid": 10,
+        "is_player": true,
+        "name": "Kart Velho",
+        "attributes": {
+         "RacePosition": 7,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 66944
+        }
+       },
+       {
+        "refid": 1006,
+        "participantid": 6,
+        "is_player": true,
+        "name": "M. Andrade",
+        "attributes": {
+         "RacePosition": 8,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 67125
+        }
+       },
+       {
+        "refid": 1008,
+        "participantid": 8,
+        "is_player": true,
+        "name": "Nina Prado",
+        "attributes": {
+         "RacePosition": 9,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 67371
+        }
+       },
+       {
+        "refid": 1012,
+        "participantid": 12,
+        "is_player": true,
+        "name": "Dona Marta",
+        "attributes": {
+         "RacePosition": 10,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 6,
+         "TotalTime": 0,
+         "FastestLapTime": 67468
+        }
+       }
+      ]
+     },
+     "race1": {
+      "start_time": 1786490460,
+      "results": [
+       {
+        "refid": 1005,
+        "participantid": 5,
+        "is_player": true,
+        "name": "Beto Faísca",
+        "attributes": {
+         "RacePosition": 1,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1538607,
+         "FastestLapTime": 66320
+        }
+       },
+       {
+        "refid": 1007,
+        "participantid": 7,
+        "is_player": true,
+        "name": "Trovão 77",
+        "attributes": {
+         "RacePosition": 2,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1541148,
+         "FastestLapTime": 66486
+        }
+       },
+       {
+        "refid": 1004,
+        "participantid": 4,
+        "is_player": true,
+        "name": "Carla Nogueira",
+        "attributes": {
+         "RacePosition": 3,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1543869,
+         "FastestLapTime": 66468
+        }
+       },
+       {
+        "refid": 1009,
+        "participantid": 9,
+        "is_player": true,
+        "name": "J. Bastos",
+        "attributes": {
+         "RacePosition": 4,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1545913,
+         "FastestLapTime": 66712
+        }
+       },
+       {
+        "refid": 1006,
+        "participantid": 6,
+        "is_player": true,
+        "name": "M. Andrade",
+        "attributes": {
+         "RacePosition": 5,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1548540,
+         "FastestLapTime": 66785
+        }
+       },
+       {
+        "refid": 1008,
+        "participantid": 8,
+        "is_player": true,
+        "name": "Nina Prado",
+        "attributes": {
+         "RacePosition": 6,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1550131,
+         "FastestLapTime": 66805
+        }
+       },
+       {
+        "refid": 1012,
+        "participantid": 12,
+        "is_player": true,
+        "name": "Dona Marta",
+        "attributes": {
+         "RacePosition": 7,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1552909,
+         "FastestLapTime": 67086
+        }
+       },
+       {
+        "refid": 1010,
+        "participantid": 10,
+        "is_player": true,
+        "name": "Kart Velho",
+        "attributes": {
+         "RacePosition": 8,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1555261,
+         "FastestLapTime": 67063
+        }
+       },
+       {
+        "refid": 1011,
+        "participantid": 11,
+        "is_player": true,
+        "name": "T. Okada",
+        "attributes": {
+         "RacePosition": 9,
+         "State": "Finished",
+         "VehicleId": 1785300635,
+         "Lap": 23,
+         "TotalTime": 1557280,
+         "FastestLapTime": 67420
+        }
+       },
+       {
+        "refid": 1013,
+        "participantid": 13,
+        "is_player": true,
+        "name": "Zé Freio",
+        "attributes": {
+         "RacePosition": 10,
+         "State": "Retired",
+         "VehicleId": 1785300635,
+         "Lap": 4,
+         "TotalTime": 0,
+         "FastestLapTime": 67365
+        }
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

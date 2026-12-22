@@ -1,0 +1,5 @@
+{
+  "url": "https://minha-liga-ams2.pages.dev/api/ingest",
+  "chave": "A_MESMA_CHAVE_INGEST_KEY_DO_CLOUDFLARE",
+  "arquivo": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Automobilista 2 - Dedicated Server\\lua_config\\sms_stats_data.json"
+}

@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars
+tools/.chave-teste.json
+tools/enviar-resultados.config.json
+tools/enviar-resultados.enviadas.txt
+tools/enviar-resultados.log
+*.producao

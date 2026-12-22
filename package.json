@@ -1,0 +1,17 @@
+{
+  "name": "minha-liga-ams2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "banco:local": "wrangler d1 migrations apply minha-liga-ams2 --local",
+    "banco:nuvem": "wrangler d1 migrations apply minha-liga-ams2 --remote",
+    "dev": "wrangler pages dev --port 8788 --ip 127.0.0.1",
+    "publicar": "wrangler pages deploy",
+    "comandos": "node tools/registrar-comandos.mjs",
+    "convite": "node tools/convite.mjs",
+    "testar": "node tools/testar.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
