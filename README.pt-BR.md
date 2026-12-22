@@ -4,17 +4,13 @@
 
 Um bot que toca uma liga de Automobilista 2 dentro do Discord: inscrição, calendário, classificação e resultados que chegam sozinhos do servidor dedicado. Roda de graça na Cloudflare.
 
-## O problema
+## Como começou
 
-Uma liga é mais do que a corrida. Alguém precisa inscrever os pilotos, avisar as datas, copiar os resultados, somar os pontos e responder às mesmas perguntas toda semana. Tudo isso cai em cima do organizador.
+Era para ser um site. Ele já funcionava, com classificação, perfil dos pilotos e uma página para o organizador, e larguei dele no mesmo dia. A liga já vivia no Discord, e um site seria mais um endereço para abrir só para ver os pontos. O site virou um bot.
 
-## A solução
+O bot começou com seis canais e uma lista de comandos. Era coisa demais para lembrar, dos dois lados, e os comandos viraram botões. Hoje o piloto vê um canal só, com a próxima corrida, a classificação e quatro botões: inscrever-se, corridas, classificação e meu perfil.
 
-Pôr a liga onde os pilotos já estão, no Discord, e fazer o resultado vir sozinho do servidor.
-
-## Como construí
-
-Um programa pequeno no PC do servidor percebe quando a corrida termina e manda o resultado para o bot. O organizador confirma de qual etapa era, com um botão, e o bot atualiza pontos, classificação e calendário. Tudo de que o piloto precisa está em botões num canal só. O bot roda no plano grátis da Cloudflare, então nenhum computador precisa ficar ligado para ele.
+O resultado vem sozinho do servidor. Quando a corrida acaba, um programa pequeno no PC do servidor manda para o bot, e o organizador só confirma de qual etapa era. O bot roda no plano grátis da Cloudflare, então nenhum computador precisa ficar ligado para ele.
 
 Por exemplo, é isto que o piloto Valdir vê ao clicar em **Classificação**: a posição dele, quantos pontos faltam para o segundo lugar e a tabela com pontos, vitórias e pódios. Veio do teste, com pilotos inventados.
 
