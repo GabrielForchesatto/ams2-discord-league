@@ -4,6 +4,20 @@
 
 A bot that runs an Automobilista 2 league inside Discord: registration, calendar, standings and results that arrive by themselves from the dedicated server. It runs for free on Cloudflare.
 
+## The problem
+
+A league is more than the race. Someone has to register the drivers, announce the dates, copy the results, add up the points and answer the same questions every week. All of that falls on the organiser.
+
+## The solution
+
+Put the league where the drivers already are, Discord, and let the result come by itself from the server.
+
+## How I built it
+
+A small program on the server's PC notices when a race ends and sends the result to the bot. The organiser confirms which round it was, with one button, and the bot updates points, standings and calendar. Everything the driver needs is in buttons in one channel. The bot runs on Cloudflare's free plan, so no computer has to stay on for it.
+
+For example, this is what the driver Valdir sees after pressing **Classificação** (standings): his position, how many points he needs for second place, and the table with points (Pts), wins (Vit) and podiums (Pód). It comes from the test, with invented drivers; the bot speaks Brazilian Portuguese.
+
 ```text
 Classificação
 Temporada teste: 1 de 1 etapas disputadas
@@ -16,9 +30,7 @@ Você está em 3º, com 15 pontos. Faltam 3 para o 2º lugar.
 4  Novato           13   0   0
 ```
 
-*What a driver sees after pressing Classificação (standings), taken from the test with invented drivers. Texts are in Brazilian Portuguese.*
-
-## What I built and why
+## What it does
 
 | What | Why |
 |---|---|
