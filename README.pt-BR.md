@@ -4,15 +4,11 @@
 
 Um bot que toca uma liga de Automobilista 2 dentro do Discord: inscrição, calendário, classificação e resultados que chegam sozinhos do servidor dedicado. Roda de graça na Cloudflare.
 
-## Como começou
+## O que resolve
 
-Era para ser um site. Ele já funcionava, com classificação, perfil dos pilotos e uma página para o organizador, e larguei dele no mesmo dia. A liga já vivia no Discord, e um site seria mais um endereço para abrir só para ver os pontos. O site virou um bot.
+Reúne no Discord a inscrição, o calendário, a classificação e os resultados de uma liga. O resultado de cada corrida vem direto do servidor dedicado.
 
-O bot começou com seis canais e uma lista de comandos. Era coisa demais para lembrar, dos dois lados, e os comandos viraram botões. Hoje o piloto vê um canal só, com a próxima corrida, a classificação e quatro botões: inscrever-se, corridas, classificação e meu perfil.
-
-O resultado vem sozinho do servidor. Quando a corrida acaba, um programa pequeno no PC do servidor manda para o bot, e o organizador só confirma de qual etapa era. O bot roda no plano grátis da Cloudflare, então nenhum computador precisa ficar ligado para ele.
-
-Por exemplo, é isto que o piloto Valdir vê ao clicar em **Classificação**: a posição dele, quantos pontos faltam para o segundo lugar e a tabela com pontos, vitórias e pódios. Veio do teste, com pilotos inventados.
+Exemplo da resposta ao botão **Classificação**: a posição do piloto, os pontos que faltam para o segundo lugar e a tabela com pontos, vitórias e pódios. Os pilotos são inventados.
 
 ```text
 Classificação
@@ -26,19 +22,19 @@ Você está em 3º, com 15 pontos. Faltam 3 para o 2º lugar.
 4  Novato           13   0   0
 ```
 
-## O que ele faz
+## Recursos
 
-| O quê | Por quê |
+| Recurso | Descrição |
 |---|---|
-| **Tudo por botões** em um canal, ou `/liga` | O piloto acha a próxima corrida, os pontos e a inscrição sem perguntar a ninguém |
-| **Resultado direto do servidor**: quem organiza só confirma de qual etapa é a corrida | Digitar resultado a partir de um print demora e gera erro |
-| **Pontos, pole e volta mais rápida** definidos por temporada, com classificação por categoria de carro | Cada liga tem as suas regras |
-| **Cada etapa vira um evento do Discord** | O próprio Discord lembra quem tem interesse |
-| **Punição em pontos com motivo**, visível para todos | O piloto sabe por quê, e ninguém precisa mexer em planilha |
-| **Desfazer** um resultado | Escolher a corrida errada fica fácil de corrigir |
-| **Mensalidade** por Pix, com comprovante enviado em particular | Quem organiza não precisa controlar os pagamentos na mão |
+| **Botões em um canal** | Inscrição, corridas, classificação e perfil, também pelo comando `/liga` |
+| **Resultado automático** | O servidor envia a corrida e o organizador confirma a etapa |
+| **Pontuação por temporada** | Pontos, pole e volta mais rápida configuráveis, com classificação por categoria de carro |
+| **Eventos do Discord** | Cada etapa vira um evento, com lembrete para quem marcou interesse |
+| **Punições** | Desconto de pontos com o motivo visível para todos |
+| **Desfazer** | Remove um resultado atribuído à etapa errada |
+| **Mensalidade** | Pagamento por Pix, com comprovante enviado em particular |
 
-## O que a Reiza poderia levar para o jogo base
+## Sugestões para o jogo base
 
 1. **Ligas dentro do jogo**: calendário, inscrição, carros e pistas de cada etapa, pontos e classificação, com o servidor configurado pela etapa.
 2. Um link da liga que abre o lobby certo, com o carro e a pintura certos.
@@ -87,7 +83,7 @@ Na noite da corrida, ligue o addon `sms_stats`, que já vem com o servidor (`lua
 
 ## Bom saber
 
-- Todos os testes automáticos passam. Ele está no ar no Discord do meu grupo; falta a primeira corrida de verdade por ele.
+- Os testes automáticos passam e o bot está no ar. Ainda não foi usado numa corrida oficial.
 - O banco guarda nomes, SteamIDs, IDs do Discord e comprovantes de pagamento. Ele é de quem publica o bot e precisa ser tratado como privado.
 
 ## Licença

@@ -4,15 +4,11 @@
 
 A bot that runs an Automobilista 2 league inside Discord: registration, calendar, standings and results that arrive by themselves from the dedicated server. It runs for free on Cloudflare.
 
-## How it started
+## What it solves
 
-It was going to be a website. I had it working, with standings, driver profiles and a page for the organiser, and dropped it the same day. The league already lived on Discord, and a website would be one more address to open just to check your points. The site became a bot.
+Brings registration, calendar, standings and results of a league to Discord. The result of each race comes straight from the dedicated server.
 
-The bot started with six channels and a list of commands. That was too much to remember on both sides, so the commands turned into buttons. Today the driver sees one channel, with the next race, the standings and four buttons: sign up, races, standings and my profile.
-
-The results come from the server by themselves. When a race ends, a small program on the server's PC sends it to the bot, and the organiser only confirms which round it was. The bot runs on Cloudflare's free plan, so no computer has to stay on for it.
-
-For example, this is what the driver Valdir sees after pressing **Classificação** (standings): his position, how many points he needs for second place, and the table with points (Pts), wins (Vit) and podiums (Pód). It comes from the test, with invented drivers; the bot speaks Brazilian Portuguese.
+Example of the answer to the **Classificação** (standings) button: the driver's position, the points needed for second place, and the table with points (Pts), wins (Vit) and podiums (Pód). The drivers are invented and the bot is in Brazilian Portuguese.
 
 ```text
 Classificação
@@ -26,19 +22,19 @@ Você está em 3º, com 15 pontos. Faltam 3 para o 2º lugar.
 4  Novato           13   0   0
 ```
 
-## What it does
+## Features
 
-| What | Why |
+| Feature | Description |
 |---|---|
-| **Everything through buttons** in one channel, or `/liga` | The driver finds the next race, the points and the registration without asking anyone |
-| **Results straight from the server**: the organiser only confirms which round the race belongs to | Typing results from a screenshot takes time and creates errors |
-| **Points, pole and fastest lap** set per season, with standings per car class | Each league has its own rules |
-| **Each round becomes a Discord event** | Discord itself reminds whoever is interested |
-| **Points penalties with a reason**, shown to everyone | The driver knows why, and nobody has to edit a spreadsheet |
-| **Undo** for a result | Picking the wrong race is easy to fix |
-| **Monthly fee** by Pix, with receipt sent in private | The organiser does not have to keep track of payments by hand |
+| **Buttons in one channel** | Registration, races, standings and profile, also through the `/liga` command |
+| **Automatic results** | The server sends the race and the organiser confirms the round |
+| **Points per season** | Configurable points, pole and fastest lap, with standings per car class |
+| **Discord events** | Each round becomes an event, with a reminder for whoever marked interest |
+| **Penalties** | Points deducted, with the reason visible to everyone |
+| **Undo** | Removes a result assigned to the wrong round |
+| **Monthly fee** | Payment by Pix, with the receipt sent in private |
 
-## What Reiza could bring to the base game
+## Suggestions for the base game
 
 1. **Leagues inside the game**: calendar, registration, cars and tracks for each round, points and standings, with the server set up by the round.
 2. A league link that opens the right lobby, with the right car and livery.
@@ -87,7 +83,7 @@ On race night, turn on the `sms_stats` addon that comes with the server (`luaApi
 
 ## Good to know
 
-- All automatic tests pass. It is online in my group's Discord; the first real race through it is still pending.
+- The automatic tests pass and the bot is online. It has not been used in an official race yet.
 - The database keeps names, SteamIDs, Discord IDs and payment receipts. It belongs to whoever publishes the bot, and must be treated as private.
 
 ## Licence
