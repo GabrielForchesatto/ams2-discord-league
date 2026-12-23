@@ -6,7 +6,7 @@ A bot that runs an Automobilista 2 league inside Discord: registration, calendar
 
 ## What it solves
 
-Brings registration, calendar, standings and results of a league to Discord. The result of each race comes straight from the dedicated server.
+Brings registration, calendar, standings and results of a league to Discord. The result of each race comes straight from the dedicated server, a separate application from the game, installed through Steam in **Library › Tools › Automobilista 2 - Dedicated Server**.
 
 Example of the answer to the **Classificação** (standings) button: the driver's position, the points needed for second place, and the table with points (Pts), wins (Vit) and podiums (Pód). The drivers are invented and the bot is in Brazilian Portuguese.
 

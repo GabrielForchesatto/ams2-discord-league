@@ -6,7 +6,7 @@ Um bot que toca uma liga de Automobilista 2 dentro do Discord: inscrição, cale
 
 ## O que resolve
 
-Reúne no Discord a inscrição, o calendário, a classificação e os resultados de uma liga. O resultado de cada corrida vem direto do servidor dedicado.
+Reúne no Discord a inscrição, o calendário, a classificação e os resultados de uma liga. O resultado de cada corrida vem direto do servidor dedicado, um aplicativo separado do jogo, instalado pela Steam em **Biblioteca › Ferramentas › Automobilista 2 - Dedicated Server**.
 
 Exemplo da resposta ao botão **Classificação**: a posição do piloto, os pontos que faltam para o segundo lugar e a tabela com pontos, vitórias e pódios. Os pilotos são inventados.
 
